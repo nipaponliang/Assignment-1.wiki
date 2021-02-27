@@ -1,6 +1,3 @@
-Welcome to the Assignment-1 wiki!
-
-![5.1.1](image_jenkins/5.1.1.png)
 
 # 5. ศึกษาวิธีการติดตั้ง Jenkins และการตั้งค่า (Configuration) ในการที่จะทำให้ 
 
