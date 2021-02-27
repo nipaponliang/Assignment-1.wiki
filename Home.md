@@ -54,7 +54,6 @@ Welcome to the Assignment-1 wiki!
 
 ![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.1.12.png?raw=true)
 
-
 ![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.1.13.png?raw=true)
 
 ### click new item เพื่อสร้าง item
@@ -98,3 +97,51 @@ Welcome to the Assignment-1 wiki!
 ### ถ้าอยากจะให้ run แบบอัติโนมัติก็ใส่ในช่องนี้เลือกตามที่ต้องการ ซึ่งในตัวอย่างจะใส่ * ไปห้าตัว หมายความว่าให้ run เองทุกๆ 5 วินาที
 
 ![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.2.5.png?raw=true)
+
+
+## (3) Jenkins สามารถทำงานร่วมกับ Robotframework เพื่อทำการทดสอบระดับ UAT บน Web application ได้
+
+### อันดับแรกตั้งชื่อ item ก่อน แล้วเลือก freestyle project
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.1.png?raw=true)
+
+### จากนั้นใส่ URL git ที่อยู่ของ .robot ที่เราเก็บไว้ลงไป
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.2.png?raw=true)
+
+### ให้ robot ทดสอบอัติโนมัติทุกๆ  1 นาที
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.3.png?raw=true)
+
+### ไปที่ Manage Jenkinns แล้วเลือก Manage Plugin เพื่อเลือก robot framework plugin จากนั้นกดติดตั้ง
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.4.png?raw=true)
+
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.5.png?raw=true)
+
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.6.png?raw=true)
+
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.7.png?raw=true)
+
+### เพราะว่า run บน window เลยเลือก Execute Window จากนั้น ใช้คำสั่ง robot * เพื่อรันไฟล์ทุกไฟล์ แล้วกรอก Post-build Actions ตามรูปด้านล่างเพื่อให้แสดงผลลัพธ์ จากนั้นกด Build now จะเห็นผลลัพธ์ของ robot result
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.8.png?raw=true)
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.9.png?raw=true)
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.10.png?raw=true)
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.3.11.png?raw=true)
+
+
+## (4) การติดตั้งและตั้งต่า Robot framework plugin ให้สามารถดูผลลัพธ์การทดสอบของ Robot framework ได้
+
+### เมื่อติดตั้ง robot framework plugin เรียบร้อยแล้วก็ทำตามข้อ 3 ข้างต้น จากนั้นกดดู Console Output ก็จะเจอผลลัพธ์ของไฟล์ที่เรารัน
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.4.1.png?raw=true)
+
+![alt text](https://github.com/nipaponliang/Assignment-1/blob/main/image_jenkins/5.4.2.png?raw=true)
+
